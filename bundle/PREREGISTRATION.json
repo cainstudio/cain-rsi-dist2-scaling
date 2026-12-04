@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.rsi_dist2.prereg.v1",
+ "study": "RSI-DIST-2",
+ "title": "The memory requirement scales with the number of recurring behaviours",
+ "frozen_at": "2026-12-04T18:30:52.313029Z",
+ "salt_commitment": "2434b2a4fc2bbf1068a6a0594c50de77c62fbf7d51d9b2dedd18cf7f0ce8926e",
+ "design": {
+  "k_values": [
+   2,
+   4,
+   8,
+   16,
+   24
+  ],
+  "caps": [
+   8,
+   16,
+   24,
+   32,
+   48,
+   56
+  ],
+  "salts": [
+   "dist2-alpha",
+   "dist2-beta"
+  ],
+  "worlds_per_salt": 4,
+  "base_items": 8,
+  "rows": 240
+ },
+ "hypotheses": {
+  "H1_required_monotone_in_k": {
+   "direction": "non_decreasing"
+  },
+  "H2_required_equals_8_plus_k": {
+   "tolerance": 4,
+   "k": [
+    8,
+    16,
+    24
+   ]
+  },
+  "H3_step_at_least_8": {
+   "k_pair": [
+    24,
+    2
+   ],
+   "min_step": 8
+  },
+  "H4_independent_below_90_at_56": {
+   "threshold": 0.9
+  }
+ },
+ "falsifiers": {
+  "H1": "required cap decreases as k rises",
+  "H2": "|required - (8+k)| > 4",
+  "H3": "required(24) - required(2) < 8",
+  "H4": "INDEP(56) >= 0.90"
+ },
+ "prediction": "required library = 8 + k; the step is the number of distinct behaviours the substrate requires.",
+ "honesty": [
+  "constructed permutation substrate",
+  "deterministic",
+  "same team",
+  "0 external attestations"
+ ]
+}

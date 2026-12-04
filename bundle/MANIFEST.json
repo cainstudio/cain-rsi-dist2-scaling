@@ -1,0 +1,14 @@
+{
+ "schema": "cain42.evidence.manifest.v1",
+ "study": "RSI-DIST-2",
+ "files": {
+  "ANALYSIS.json": "283fee4c85e902590d30208f540c3f64101837157404331c6171d60ee08eb630",
+  "PREREGISTRATION.json": "1160c08f6ae683c497efeb036e087f4b30e132d066338f34c4665adaf1738afa",
+  "README.md": "6b960d2a718440f648d85c5fdeddd85daa11d88ae1bc714f43d03698430c1310",
+  "ROWS.jsonl": "2fbc29d30087e77ce74bef53d6e777cbcb0bf7cab714beb698fc5f9cbd6244ce",
+  "SALTS.json": "ebfa65686c981c464c21a0bf9ddae9f5eb2469b960710c34c4830ee42476c809",
+  "SALT_COMMITMENT.txt": "89853241f9c5bebb03bd59fe76fafb2953315163cb43c7c601e6ae5d7dba194c",
+  "SUMMARY.json": "e4412877af9fef53909375c7887b31a367c72789df4881e28907c2bc417cf18e",
+  "verify_dist2_offline.py": "92b8884daad7e98b82ee46495b78fa4bbba2cfb92429ede29b9a169a76789b95"
+ }
+}

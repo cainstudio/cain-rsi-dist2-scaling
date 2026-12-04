@@ -1,0 +1,201 @@
+{
+ "schema": "cain42.rsi_dist2.analysis.v1",
+ "study": "RSI-DIST-2",
+ "generated_at": "2026-12-04T18:32:25.156826Z",
+ "cells": {
+  "2|8": {
+   "mean": 0.0,
+   "n": 8
+  },
+  "2|16": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "2|24": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "2|32": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "2|48": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "2|56": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "4|8": {
+   "mean": 0.0,
+   "n": 8
+  },
+  "4|16": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "4|24": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "4|32": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "4|48": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "4|56": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "8|8": {
+   "mean": 0.0,
+   "n": 8
+  },
+  "8|16": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "8|24": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "8|32": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "8|48": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "8|56": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "16|8": {
+   "mean": 0.0,
+   "n": 8
+  },
+  "16|16": {
+   "mean": 0.2637,
+   "n": 8
+  },
+  "16|24": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "16|32": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "16|48": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "16|56": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "24|8": {
+   "mean": 0.0,
+   "n": 8
+  },
+  "24|16": {
+   "mean": 0.1309,
+   "n": 8
+  },
+  "24|24": {
+   "mean": 0.4688,
+   "n": 8
+  },
+  "24|32": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "24|48": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "24|56": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "INDEP|8": {
+   "mean": 0.0,
+   "n": 8
+  },
+  "INDEP|16": {
+   "mean": 0.0117,
+   "n": 8
+  },
+  "INDEP|24": {
+   "mean": 0.0605,
+   "n": 8
+  },
+  "INDEP|32": {
+   "mean": 0.1562,
+   "n": 8
+  },
+  "INDEP|48": {
+   "mean": 0.3867,
+   "n": 8
+  },
+  "INDEP|56": {
+   "mean": 0.5938,
+   "n": 8
+  }
+ },
+ "required_cap": {
+  "2": 16,
+  "4": 16,
+  "8": 16,
+  "16": 24,
+  "24": 32
+ },
+ "required_cap_indep": null,
+ "hypotheses": {
+  "H1_required_monotone_in_k": {
+   "required": {
+    "2": 16,
+    "4": 16,
+    "8": 16,
+    "16": 24,
+    "24": 32
+   },
+   "decision": "CONFIRMED"
+  },
+  "H2_required_equals_8_plus_k": {
+   "deltas": {
+    "8": 0,
+    "16": 0,
+    "24": 0
+   },
+   "decision": "CONFIRMED"
+  },
+  "H3_step_at_least_8": {
+   "step": 16,
+   "decision": "CONFIRMED"
+  },
+  "H4_independent_below_90_at_56": {
+   "coverage": 0.5938,
+   "decision": "CONFIRMED"
+  }
+ },
+ "verdicts": {
+  "H1_required_monotone_in_k": "CONFIRMED",
+  "H2_required_equals_8_plus_k": "CONFIRMED",
+  "H3_step_at_least_8": "CONFIRMED",
+  "H4_independent_below_90_at_56": "CONFIRMED"
+ },
+ "verdict": "DISTRIBUTION_SCALING_CONFIRMED",
+ "finding": "Required stored behaviours rise with the number of recurring motifs: {2: 16, 4: 16, 8: 16, 16: 24, 24: 32}. The independent family does not reach 0.90 by cap 56 (0.594). Required ~= max(16, 8 + k).",
+ "counts": {
+  "rows": 288,
+  "worlds": 8,
+  "k_values": 6
+ },
+ "limit": "constructed permutation substrate; the motif set is shared by dev and sealed by construction (that is the property under test); 8 worlds; same team; 0 external attestations."
+}
